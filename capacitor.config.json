@@ -1,0 +1,30 @@
+{
+  "appId": "com.neckangle.bleapp",
+  "appName": "NeckAngle BLE",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "AdMob": {
+      "appIdAndroid": "ca-app-pub-3940256099942544~3347511713",
+      "appIdIos": "ca-app-pub-3940256099942544~1458002511"
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#E53935",
+      "sound": "beep.wav"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#121212"
+    }
+  },
+  "android": {
+    "backgroundColor": "#121212"
+  },
+  "ios": {
+    "backgroundColor": "#121212",
+    "contentInset": "automatic"
+  }
+}
